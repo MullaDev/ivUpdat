@@ -424,7 +424,7 @@
       "SNI": "mango4g.rw",
       "ProxyIP": "",
       "ProxyPort": "",
-      "TlsPortOverride": "",
+      "TlsPortOverride": "443",
       "dnsKey": "",
       "udp_port_range": "20000-50000",
       "udpDown": "100",
