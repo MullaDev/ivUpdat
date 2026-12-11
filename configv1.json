@@ -1,5 +1,5 @@
 {
-  "Version": 17,
+  "Version": 18,
   "ReleaseNotes": "Config Version: 1.7",
   "ReleaseNotes1": "GOOES BUMP ERROR ☠️",
   "show_network_list": true,
@@ -23,7 +23,7 @@
       "Name": "Best Server ☠️",
       "ServerIP": "ssh-nl1.sshkit.org",
       "ServerPort": "22",
-      "TlsPort": "80",
+      "TlsPort": "443",
       "ServerUser": "sshkit-1758051729",
       "ServerPass": "00",
       "ProxyIP": "ssh-nl1.sshkit.org",
@@ -90,8 +90,8 @@
     {
       "Name": "Best Server [5]",
       "ServerIP": "uk.sshws.net",
-      "ServerPort": "80",
-      "TlsPort": "80",
+      "ServerPort": "22",
+      "TlsPort": "443",
       "ServerUser": "fastssh.com-rw00",
       "ServerPass": "00",
       "ProxyIP": "169.58.175.115",
