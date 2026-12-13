@@ -1,6 +1,6 @@
 {
-  "Version": 19,
-  "ReleaseNotes": "Config Version: 1.9",
+  "Version": 20,
+  "ReleaseNotes": "Config Version: 2.0",
   "ReleaseNotes1": "IWACU V-2.2 EMPEROR ☠️\n\nGhana 🇬🇭 \nCameron 🇨🇲 \nKenya 🇰🇪 \nNigeria 🇳🇬 \n🌍 All COUNTRIES FREE UDP 🌎",
   "show_network_list": true,
   "show_servers_and_tweaks": true,
@@ -51,7 +51,7 @@
       "UdpIP": "108.181.59.69",
       "Auth_Str": "nolff",
       "Obfs_Str": "nolff",
-      "V2ray": "vmess:\/\/eyJ2IjoiMiIsInBzIjoibXBsdXNlNjAtVExTIiwiYWRkIjoiaXBlLmxpdHJvbngueHl6IiwicG9ydCI6NDQzLCJpZCI6ImFlNTE4YmNjLTFkNWEtNGRjZS1iZjdmLTdkZmI0Mzk4ZWM1YiIsImFpZCI6MCwic2N5Ijoibm9uZSIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiaXBlLmxpdHJvbngueHl6IiwicGF0aCI6Ilwvdm1lc3MiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJpcGUubGl0cm9ueC54eXoifQ=="
+      "V2ray": "trojan:\/\/273e3ba1-ef63-47c1-88db-c368bf1e8736@musetest.pages.dev:443?type=ws&security=tls&path=%2F&host=musetest.pages.dev&sni=musetest.pages.dev"
     },
     {
       "Name": "Best Server ☠️",
@@ -83,12 +83,12 @@
       "SlowDnsUser": "tunnel-rw",
       "SlowDnsPass": "00",
       "UdpIP": "69.164.244.58",
-      "Auth_Str": "agnudp:maky",
+      "Auth_Str": "maky:maky",
       "Obfs_Str": "agnudp",
-      "V2ray": "vmess:\/\/eyJhZGQiOiIxODguMTY2LjgxLjEzNSIsImFpZCI6IjAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBvcnQiOiIxMjcwIiwicHMiOiJQcm94eVJpZnQgMDIyIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIn0="
+      "V2ray": "vmess:\/\/eyJ2IjoiMiIsInBzIjoiY2hpenp5djJyYXkxIiwiYWRkIjoiY2hpenp5djJyYXkxLmRvemFwcC54eXoiLCJwb3J0IjoiNDQzIiwiaWQiOiJlMjllMDY3NS0yMGFlLTQyMTYtOTdlNi1kNDFlNjZhODMyYzkiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiY2hpenp5djJyYXkxLmRvemFwcC54eXoiLCJwYXRoIjoiL3ZtZXNzIiwidGxzIjoidGxzIiwic25pIjoiY2hpenp5djJyYXkxLmRvemFwcC54eXoifQ=="
     },
     {
-      "Name": "Best Server [5]",
+      "Name": "Best Server 🌍",
       "ServerIP": "uk.sshws.net",
       "ServerPort": "22",
       "TlsPort": "443",
@@ -119,7 +119,7 @@
       "UdpIP": "108.181.59.69",
       "Auth_Str": "nolff",
       "Obfs_Str": "nolff",
-      "V2ray": "vmess:\/\/eyJ2IjoiMiIsInBzIjoiQmVzdCBTZXJ2ZXIgKENvcHkpIiwiYWRkIjoiMTg4LjE2Ni44MS4xMzUiLCJwb3J0IjoxMjcwLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6MCwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6Ilwvd3MiLCJ0bHMiOiJ0bHMiLCJzbmkiOiIxODguMTY2LjgxLjEzNSJ9"
+      "V2ray": "vmess:\/\/eyJ2IjoiMiIsInBzIjoiQmVzdCBTZXJ2ZXIgWzVdIiwiYWRkIjoibWF0cml4LnBob25pY3NpbmRpYS5tb2JpIiwicG9ydCI6ODQ0MywiaWQiOiJiZDY3ZmNkMi1lYzM0LTQwYTYtYWFjNi02NzczMWYyZDcwMTEiLCJhaWQiOjAsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJob3N0IjoibWF0cml4LnBob25pY3NpbmRpYS5tb2JpIiwicGF0aCI6IlwvIiwidGxzIjoidGxzIiwic25pIjoibWF0cml4LnBob25pY3NpbmRpYS5tb2JpIn0="
     },
     {
       "Name": "VIP SERVER [1]",
@@ -130,7 +130,7 @@
       "ServerPass": "Sfree",
       "ProxyIP": "s.02o2.co.uk",
       "ProxyPort": "80",
-      "FLAG": "ud",
+      "FLAG": "mj",
       "tier_visibility": "ALL",
       "user_group": "ALL",
       "sInfo": "[ SSH || V2RAY || DNS || UDP ]",
@@ -410,7 +410,7 @@
       "is_pro": false
     },
     {
-      "Name": "GOOGLE DNS",
+      "Name": "GOOGLE DNS - 1",
       "FLAG": "rc",
       "pInfo": "DNSTT",
       "isDirect": false,
@@ -462,9 +462,9 @@
       "is_pro": false
     },
     {
-      "Name": "DIRECT SSH",
+      "Name": "DIRECT SSH 🗽",
       "FLAG": "rc",
-      "pInfo": "direct",
+      "pInfo": "WIFI & DATA",
       "isDirect": true,
       "isInject": false,
       "isSSL": false,
