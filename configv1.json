@@ -1,7 +1,7 @@
 {
-  "Version": 22,
-  "ReleaseNotes": "Config Version: 2.2\n\nServer Speed fixed",
-  "ReleaseNotes1": "IWACU V-2.2 EMPEROR ☠️",
+  "Version": 23,
+  "ReleaseNotes": "Config Version: 2.2\n\nServer Speed fixed\nSlow Dns & V2Ray Servers",
+  "ReleaseNotes1": "IWACU V-2.3 EMPEROR ☠️",
   "show_network_list": true,
   "show_servers_and_tweaks": true,
   "show_world_map": true,
