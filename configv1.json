@@ -1,6 +1,6 @@
 {
   "Version": 24,
-  "ReleaseNotes": "Config Version: 2.3\n\nServer Speed fixed\nSlow Dns & V2Ray Servers",
+  "ReleaseNotes": "Config Version: 2.4\n\nServer Speed fixed\nSlow Dns & V2Ray Servers",
   "ReleaseNotes1": "IWACU V-2.3 EMPEROR ☠️",
   "show_network_list": true,
   "show_servers_and_tweaks": true,
@@ -183,8 +183,8 @@
       "FLAG": "ud",
       "tier_visibility": "ALL",
       "user_group": "ALL",
-      "visibility": "OFF",
-      "visible": false,
+      "visibility": "ON",
+      "visible": true,
       "sInfo": "[ SSH || V2RAY || DNS || UDP ]",
       "info": "[ SSH || V2RAY || DNS || UDP ]",
       "serverMsg": "<div class=\"rainbow-text\">\n\t<span class=\"block-line\">IWACU PREMIUM\t<\/span>\n<\/div>",
