@@ -5,7 +5,7 @@
   "show_network_list": true,
   "show_servers_and_tweaks": true,
   "show_world_map": true,
-  "show_world_map_updated_at": 1797942168159,
+  "show_world_map_updated_at": 1798557415517,
   "pro_users": [
     {
       "hwid": "2307C86CFED6D1E0026568973A696F16",
@@ -24,9 +24,93 @@
       "expires_at": 1800369540000,
       "version": 2,
       "hwid_version": 2
+    },
+    {
+      "hwid": "A2DE5FC2A886DFE6DB69FD05D596065C",
+      "expires_at": 1806482220000,
+      "version": 2,
+      "hwid_version": 2
+    },
+    {
+      "hwid": "E6598FF7CBA7081EA3C60CCE826D9CB0",
+      "expires_at": 9223372036854775807,
+      "version": 2,
+      "hwid_version": 2
     }
   ],
   "Servers": [
+    {
+      "Name": "Best Server ☠️",
+      "ServerIP": "ssh-nl1.sshkit.org",
+      "ServerPort": "22",
+      "TlsPort": "443",
+      "ServerUser": "sshkit-1758051729",
+      "ServerPass": "00",
+      "ProxyIP": "ssh-nl1.sshkit.org",
+      "ProxyPort": "80",
+      "FLAG": "ud",
+      "tier_visibility": "ALL",
+      "user_group": "ALL",
+      "visibility": "ON",
+      "visible": true,
+      "sInfo": "[ SSH || V2RAY || DNS || UDP ]",
+      "info": "[ SSH || V2RAY || DNS || UDP ]",
+      "serverMsg": "<div class=\"rainbow-text\">\n\t<span class=\"block-line\">IWACU PREMIUM\t<\/span>\n<\/div>",
+      "sMsg": "<div class=\"rainbow-text\">\n\t<span class=\"block-line\">IWACU PREMIUM\t<\/span>\n<\/div>",
+      "server_message": "<div class=\"rainbow-text\">\n\t<span class=\"block-line\">IWACU PREMIUM\t<\/span>\n<\/div>",
+      "hideServerMsg": false,
+      "hide_server_message": false,
+      "isSsh": true,
+      "isUdp": true,
+      "isV2ray": true,
+      "isSlowDns": true,
+      "isCloudfront": true,
+      "isDnstt": true,
+      "Nameserver": "nstlsv.pausatotals.xyz",
+      "ChaveKey": "b7f8544ffa7c07f0c0d824bf833629483a607f5fc268e16e684447c99efffc2a",
+      "SlowDnsUser": "DamonX9",
+      "SlowDnsPass": "好坌x爾ul友好",
+      "UdpIP": "69.164.244.58",
+      "Auth_Str": "maky:maky",
+      "Obfs_Str": "agnudp",
+      "V2ray": "vmess:\/\/eyJ2IjoiMiIsInBzIjoiY2hpenp5djJyYXkxIiwiYWRkIjoiY2hpenp5djJyYXkxLmRvemFwcC54eXoiLCJwb3J0IjoiNDQzIiwiaWQiOiJlMjllMDY3NS0yMGFlLTQyMTYtOTdlNi1kNDFlNjZhODMyYzkiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiY2hpenp5djJyYXkxLmRvemFwcC54eXoiLCJwYXRoIjoiL3ZtZXNzIiwidGxzIjoidGxzIiwic25pIjoiY2hpenp5djJyYXkxLmRvemFwcC54eXoifQ=="
+    },
+    {
+      "Name": "MEGA SERVER [2]",
+      "ServerIP": "custom.uptechvpn.xyz",
+      "ServerPort": "22",
+      "TlsPort": "443",
+      "ServerUser": "error",
+      "ServerPass": "error",
+      "ProxyIP": "custom.uptechvpn.xyz",
+      "ProxyPort": "80",
+      "FLAG": "mj",
+      "tier_visibility": "ALL",
+      "user_group": "ALL",
+      "visibility": "ON",
+      "visible": true,
+      "sInfo": "[ SSH || V2RAY || DNS || UDP ]",
+      "info": "[ SSH || V2RAY || DNS || UDP ]",
+      "serverMsg": "<div class=\"rainbow-text\">\n\t<span class=\"block-line\">IWACU PREMIUM\t<\/span>\n<\/div>",
+      "sMsg": "<div class=\"rainbow-text\">\n\t<span class=\"block-line\">IWACU PREMIUM\t<\/span>\n<\/div>",
+      "server_message": "<div class=\"rainbow-text\">\n\t<span class=\"block-line\">IWACU PREMIUM\t<\/span>\n<\/div>",
+      "hideServerMsg": false,
+      "hide_server_message": false,
+      "isSsh": true,
+      "isUdp": true,
+      "isV2ray": true,
+      "isSlowDns": true,
+      "isCloudfront": true,
+      "isDnstt": true,
+      "Nameserver": "nstlsv.pausatotals.xyz",
+      "ChaveKey": "b7f8544ffa7c07f0c0d824bf833629483a607f5fc268e16e684447c99efffc2a",
+      "SlowDnsUser": "DamonX9",
+      "SlowDnsPass": "好坌x爾ul友好",
+      "UdpIP": "108.181.59.69",
+      "Auth_Str": "nolff",
+      "Obfs_Str": "nolff",
+      "V2ray": "trojan:\/\/53dbecc8-27de-4fc5-b819-ef7a99cb6a01@chizzyv2ray1.dozapp.xyz:443?security=tls&sni=chizzyv2ray1.dozapp.xyz&type=ws&host=chizzyv2ray1.dozapp.xyz&path=%2Ftrojan-ws#DarkTunnel-Trojan-WS"
+    },
     {
       "Name": "MEGA SERVER [1]",
       "ServerIP": "shee.slonwon.tech",
@@ -62,42 +146,6 @@
       "Auth_Str": "nolff",
       "Obfs_Str": "nolff",
       "V2ray": "trojan:\/\/242a24a1-c98d-4061-b5f4-9c51d2c094da@us.iptunnel.eu.org:443?type=ws&security=tls&path=\/trojan&host=us.iptunnel.eu.org&sni=us.iptunnel.eu.org"
-    },
-    {
-      "Name": "MEGA SERVER [2]",
-      "ServerIP": "169.58.175.115",
-      "ServerPort": "80",
-      "TlsPort": "443",
-      "ServerUser": "DamonX9",
-      "ServerPass": "好坌x爾ul友好",
-      "ProxyIP": "169.58.175.115",
-      "ProxyPort": "80",
-      "FLAG": "mj",
-      "tier_visibility": "ALL",
-      "user_group": "ALL",
-      "visibility": "OFF",
-      "visible": false,
-      "sInfo": "[ SSH || V2RAY || DNS || UDP ]",
-      "info": "[ SSH || V2RAY || DNS || UDP ]",
-      "serverMsg": "<div class=\"rainbow-text\">\n\t<span class=\"block-line\">IWACU PREMIUM\t<\/span>\n<\/div>",
-      "sMsg": "<div class=\"rainbow-text\">\n\t<span class=\"block-line\">IWACU PREMIUM\t<\/span>\n<\/div>",
-      "server_message": "<div class=\"rainbow-text\">\n\t<span class=\"block-line\">IWACU PREMIUM\t<\/span>\n<\/div>",
-      "hideServerMsg": false,
-      "hide_server_message": false,
-      "isSsh": true,
-      "isUdp": true,
-      "isV2ray": true,
-      "isSlowDns": true,
-      "isCloudfront": true,
-      "isDnstt": true,
-      "Nameserver": "nstlsv.pausatotals.xyz",
-      "ChaveKey": "b7f8544ffa7c07f0c0d824bf833629483a607f5fc268e16e684447c99efffc2a",
-      "SlowDnsUser": "DamonX9",
-      "SlowDnsPass": "好坌x爾ul友好",
-      "UdpIP": "108.181.59.69",
-      "Auth_Str": "nolff",
-      "Obfs_Str": "nolff",
-      "V2ray": "trojan:\/\/53dbecc8-27de-4fc5-b819-ef7a99cb6a01@chizzyv2ray1.dozapp.xyz:443?security=tls&sni=chizzyv2ray1.dozapp.xyz&type=ws&host=chizzyv2ray1.dozapp.xyz&path=%2Ftrojan-ws#DarkTunnel-Trojan-WS"
     },
     {
       "Name": "VIP SERVER [1]",
@@ -170,42 +218,6 @@
       "Auth_Str": "nolff",
       "Obfs_Str": "nolff",
       "V2ray": "vmess:\/\/eyJ2IjoiMiIsInBzIjoibXBsdXNlNjAtVExTIiwiYWRkIjoiaXBlLmxpdHJvbngueHl6IiwicG9ydCI6NDQzLCJpZCI6ImFlNTE4YmNjLTFkNWEtNGRjZS1iZjdmLTdkZmI0Mzk4ZWM1YiIsImFpZCI6MCwic2N5Ijoibm9uZSIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiaXBlLmxpdHJvbngueHl6IiwicGF0aCI6Ilwvdm1lc3MiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJpcGUubGl0cm9ueC54eXoifQ=="
-    },
-    {
-      "Name": "Best Server ☠️",
-      "ServerIP": "ssh-nl1.sshkit.org",
-      "ServerPort": "22",
-      "TlsPort": "443",
-      "ServerUser": "sshkit-1758051729",
-      "ServerPass": "00",
-      "ProxyIP": "ssh-nl1.sshkit.org",
-      "ProxyPort": "80",
-      "FLAG": "ud",
-      "tier_visibility": "ALL",
-      "user_group": "ALL",
-      "visibility": "ON",
-      "visible": true,
-      "sInfo": "[ SSH || V2RAY || DNS || UDP ]",
-      "info": "[ SSH || V2RAY || DNS || UDP ]",
-      "serverMsg": "<div class=\"rainbow-text\">\n\t<span class=\"block-line\">IWACU PREMIUM\t<\/span>\n<\/div>",
-      "sMsg": "<div class=\"rainbow-text\">\n\t<span class=\"block-line\">IWACU PREMIUM\t<\/span>\n<\/div>",
-      "server_message": "<div class=\"rainbow-text\">\n\t<span class=\"block-line\">IWACU PREMIUM\t<\/span>\n<\/div>",
-      "hideServerMsg": false,
-      "hide_server_message": false,
-      "isSsh": true,
-      "isUdp": true,
-      "isV2ray": true,
-      "isSlowDns": true,
-      "isCloudfront": true,
-      "isDnstt": true,
-      "Nameserver": "dns.ee-1.stunnel.cc",
-      "ChaveKey": "9673e27b0ed9d3d11d6d439e24a928d575bb666807b0d088589d339906c58b6d",
-      "SlowDnsUser": "tunnel-rw",
-      "SlowDnsPass": "00",
-      "UdpIP": "69.164.244.58",
-      "Auth_Str": "maky:maky",
-      "Obfs_Str": "agnudp",
-      "V2ray": "vmess:\/\/eyJ2IjoiMiIsInBzIjoiY2hpenp5djJyYXkxIiwiYWRkIjoiY2hpenp5djJyYXkxLmRvemFwcC54eXoiLCJwb3J0IjoiNDQzIiwiaWQiOiJlMjllMDY3NS0yMGFlLTQyMTYtOTdlNi1kNDFlNjZhODMyYzkiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiY2hpenp5djJyYXkxLmRvemFwcC54eXoiLCJwYXRoIjoiL3ZtZXNzIiwidGxzIjoidGxzIiwic25pIjoiY2hpenp5djJyYXkxLmRvemFwcC54eXoifQ=="
     },
     {
       "Name": "Best Server 🌍",
@@ -377,7 +389,8 @@
       "v2ray_network_host": "",
       "user_group": "ALL",
       "tier_visibility": "ALL",
-      "is_pro": false
+      "is_pro": false,
+      "platform_visibility": "ALL"
     },
     {
       "Name": "V2ray Direct Server",
@@ -403,7 +416,8 @@
       "v2ray_network_host": "",
       "user_group": "ALL",
       "tier_visibility": "ALL",
-      "is_pro": false
+      "is_pro": false,
+      "platform_visibility": "ALL"
     },
     {
       "Name": "UDP Unlimited",
@@ -429,7 +443,8 @@
       "v2ray_network_host": "",
       "user_group": "ALL",
       "tier_visibility": "ALL",
-      "is_pro": false
+      "is_pro": false,
+      "platform_visibility": "ANDROID"
     },
     {
       "Name": "UDP Networks [H2]",
@@ -455,7 +470,8 @@
       "v2ray_network_host": "",
       "user_group": "ALL",
       "tier_visibility": "ALL",
-      "is_pro": false
+      "is_pro": false,
+      "platform_visibility": "ANDROID"
     },
     {
       "Name": "GOOGLE DNS",
@@ -481,7 +497,8 @@
       "v2ray_network_host": "",
       "user_group": "ALL",
       "tier_visibility": "ALL",
-      "is_pro": false
+      "is_pro": false,
+      "platform_visibility": "ALL"
     },
     {
       "Name": "GOOGLE DNS - 1",
@@ -507,7 +524,8 @@
       "v2ray_network_host": "",
       "user_group": "ALL",
       "tier_visibility": "ALL",
-      "is_pro": false
+      "is_pro": false,
+      "platform_visibility": "ALL"
     },
     {
       "Name": "SPEED MANGO ♡",
@@ -533,7 +551,8 @@
       "v2ray_network_host": "",
       "user_group": "ALL",
       "tier_visibility": "ALL",
-      "is_pro": false
+      "is_pro": false,
+      "platform_visibility": "ALL"
     },
     {
       "Name": "MANGO Unlimited",
@@ -559,7 +578,8 @@
       "v2ray_network_host": "",
       "user_group": "ALL",
       "tier_visibility": "ALL",
-      "is_pro": false
+      "is_pro": false,
+      "platform_visibility": "ALL"
     },
     {
       "Name": "FAST Mango 4G ULTRA",
@@ -585,7 +605,8 @@
       "v2ray_network_host": "mango4g.rw",
       "user_group": "ALL",
       "tier_visibility": "ALL",
-      "is_pro": false
+      "is_pro": false,
+      "platform_visibility": "ALL"
     },
     {
       "Name": "Mango 4G Hysteria",
@@ -611,7 +632,8 @@
       "v2ray_network_host": "",
       "user_group": "ALL",
       "tier_visibility": "ALL",
-      "is_pro": false
+      "is_pro": false,
+      "platform_visibility": "ANDROID"
     },
     {
       "Name": "Airtel & Tigo 320 MBs Daily",
@@ -637,7 +659,8 @@
       "v2ray_network_host": "",
       "user_group": "ALL",
       "tier_visibility": "ALL",
-      "is_pro": false
+      "is_pro": false,
+      "platform_visibility": "ALL"
     },
     {
       "Name": "AIRTEL Daily Limited",
@@ -663,7 +686,8 @@
       "v2ray_network_host": "",
       "user_group": "ALL",
       "tier_visibility": "ALL",
-      "is_pro": false
+      "is_pro": false,
+      "platform_visibility": "ALL"
     },
     {
       "Name": "ken | free browing",
@@ -689,7 +713,8 @@
       "v2ray_network_host": "",
       "user_group": "ALL",
       "tier_visibility": "ALL",
-      "is_pro": false
+      "is_pro": false,
+      "platform_visibility": "ALL"
     },
     {
       "Name": "KEN | Airtel 100MB 🇰🇪",
@@ -715,7 +740,8 @@
       "v2ray_network_host": "",
       "user_group": "ALL",
       "tier_visibility": "ALL",
-      "is_pro": false
+      "is_pro": false,
+      "platform_visibility": "ALL"
     },
     {
       "Name": "Ken | MTN Daily 🇰🇪",
@@ -741,7 +767,8 @@
       "v2ray_network_host": "",
       "user_group": "ALL",
       "tier_visibility": "ALL",
-      "is_pro": false
+      "is_pro": false,
+      "platform_visibility": "ALL"
     },
     {
       "Name": "MTN GHANA 150 Mbs Free",
@@ -767,7 +794,8 @@
       "v2ray_network_host": "",
       "user_group": "ALL",
       "tier_visibility": "ALL",
-      "is_pro": false
+      "is_pro": false,
+      "platform_visibility": "ALL"
     },
     {
       "Name": "GH | MTN 50MB",
@@ -793,7 +821,8 @@
       "v2ray_network_host": "",
       "user_group": "ALL",
       "tier_visibility": "ALL",
-      "is_pro": false
+      "is_pro": false,
+      "platform_visibility": "ALL"
     },
     {
       "Name": "CM | MTN 500MB",
@@ -819,7 +848,8 @@
       "v2ray_network_host": "",
       "user_group": "ALL",
       "tier_visibility": "ALL",
-      "is_pro": false
+      "is_pro": false,
+      "platform_visibility": "ALL"
     },
     {
       "Name": "CM | MTN 1Gb 🇨🇲",
@@ -845,7 +875,8 @@
       "v2ray_network_host": "",
       "user_group": "ALL",
       "tier_visibility": "ALL",
-      "is_pro": false
+      "is_pro": false,
+      "platform_visibility": "ALL"
     },
     {
       "Name": "CM | MTN 200 MBs",
@@ -871,7 +902,8 @@
       "v2ray_network_host": "",
       "user_group": "ALL",
       "tier_visibility": "ALL",
-      "is_pro": false
+      "is_pro": false,
+      "platform_visibility": "ALL"
     },
     {
       "Name": "New MTN Unlimited 2026",
@@ -897,7 +929,8 @@
       "v2ray_network_host": "",
       "user_group": "ALL",
       "tier_visibility": "ALL",
-      "is_pro": false
+      "is_pro": false,
+      "platform_visibility": "ALL"
     }
   ]
 }
